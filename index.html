@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Glitch Art Effect</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <svg style="display: none">
+      <defs>
+        <filter
+          id="noise"
+          color-interpolation-filters="linearRGB"
+          filterUnits="objectBoundingBox"
+          primitiveUnits="userSpaceOnUse"
+        >
+          <feTurbulence
+            type="turbulence"
+            baseFrequency="0 0.000001"
+            numOctaves="2"
+            seed="2"
+            stitchTiles="stitch"
+            x="0%"
+            y="0%"
+            width="100%"
+            height="100%"
+            result="turbulence"
+          />
+          <feDisplacementMap
+            in="SourceGraphic"
+            in2="turbulence"
+            scale="20"
+            xChannelSelector="R"
+            yChannelSelector="B"
+            x="0%"
+            y="0%"
+            width="100%"
+            height="100%"
+            result="displacementMap"
+          />
+        </filter>
+      </defs>
+    </svg>
+    <div class="btn-container">
+      <button class="hover-btn">Hover Me!!!</button>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+    <script src="/script.js"></script>
+  </body>
+</html>

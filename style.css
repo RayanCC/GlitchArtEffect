@@ -1,0 +1,25 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  background-color: #f7f9fc;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.hover-btn {
+  padding: 16px 36px;
+  font-size: 18px;
+  font-weight: 500;
+  color: #fff;
+  background: linear-gradient(45deg, #4776e6, #8e54e9);
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(142, 84, 233, 0.3);
+}
+
+.btn-container {
+  filter: url(#noise);
+}
